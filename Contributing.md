@@ -1,5 +1,3 @@
-# Contributing to AIctron
-
 Thank you for considering contributing to AIctron! This document outlines the guidelines for contributing to the project. Please read it carefully before making any contributions.
 
 ## 📚 Share your knowledge
